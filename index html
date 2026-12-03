@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arcade Hub | Unblocked Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">ARCADE<span>HUB</span></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#games">Games</a>
+      <a href="#categories">Categories</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tagline">YOUR NEXT GAME STARTS HERE</p>
+      <h1>PLAY WITHOUT<br><span>LIMITS.</span></h1>
+      <p class="description">
+        Discover exciting browser games, all in one place.
+      </p>
+      <a class="play-button" href="#games">EXPLORE GAMES</a>
+    </section>
+
+    <section class="search-section">
+      <input id="searchInput" type="text"
+        placeholder="Search for a game...">
+    </section>
+
+    <section id="categories">
+      <h2>GAME CATEGORIES</h2>
+      <div class="categories">
+        <div class="category">🎮 Action</div>
+        <div class="category">⚡ Platform</div>
+        <div class="category">🏎️ Racing</div>
+        <div class="category">👻 Horror</div>
+      </div>
+    </section>
+
+    <section id="games">
+      <h2>POPULAR GAMES</h2>
+      <div class="game-grid" id="gameGrid">
+        <div class="game-card">
+          <div class="game-image slope">SLOPE</div>
+          <h3>Slope</h3>
+          <p>Fast-paced endless running</p>
+        </div>
+
+        <div class="game-card">
+          <div class="game-image geometry">GEOMETRY</div>
+          <h3>Geometry Dash</h3>
+          <p>Jump through dangerous levels</p>
+        </div>
+
+        <div class="game-card">
+          <div class="game-image racing">RACING</div>
+          <h3>Racing Games</h3>
+          <p>Put your driving skills to work</p>
+        </div>
+
+        <div class="game-card">
+          <div class="game-image horror">HORROR</div>
+          <h3>Horror Games</h3>
+          <p>Explore mysterious worlds</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">ARCADE<span>HUB</span></div>
+    <p>YOUR GAMING DESTINATION</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
