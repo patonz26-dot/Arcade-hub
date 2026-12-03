@@ -1,0 +1,271 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080b18;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+.header {
+  height: 80px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0d1022;
+  border-bottom: 1px solid #25265a;
+}
+
+.logo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #9b5cff;
+  text-shadow: 0 0 15px #873cff;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #c3c6e6;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38caff;
+  text-shadow: 0 0 12px #38caff;
+}
+
+.hero {
+  min-height: 440px;
+  padding: 100px 20px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 100%, #382078 0%, transparent 65%),
+    linear-gradient(135deg, #10152d, #080b18);
+}
+
+.tagline {
+  color: #45caff;
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(42px, 7vw, 75px);
+  line-height: 1.2;
+  text-shadow: 0 0 25px #6535ff;
+}
+
+.hero h1 span {
+  color: #a66aff;
+}
+
+.description {
+  color: #b3b9d5;
+  margin: 22px 0 32px;
+}
+
+.play-button {
+  display: inline-block;
+  background: linear-gradient(90deg, #238dff, #963bff);
+  padding: 16px 32px;
+  border-radius: 8px;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 25px #633dff77;
+  transition: 0.3s;
+}
+
+.play-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 35px #8c52ff;
+}
+
+.search-section {
+  max-width: 650px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 17px 20px;
+  background: #12172d;
+  border: 1px solid #45418a;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+#searchInput:focus {
+  border-color: #4acaff;
+  box-shadow: 0 0 18px #348cff55;
+}
+
+section h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 20px;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+#categories,
+#games {
+  padding: 30px 8%;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.category {
+  padding: 24px 12px;
+  text-align: center;
+  background: #141932;
+  border: 1px solid #34376c;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.category:hover {
+  border-color: #42baff;
+  box-shadow: 0 0 20px #328dff55;
+  transform: translateY(-4px);
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.game-card {
+  background: #12172d;
+  border: 1px solid #292e5b;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.game-card:hover {
+  transform: translateY(-6px);
+  border-color: #8e50ff;
+  box-shadow: 0 0 22px #773dff55;
+}
+
+.game-image {
+  height: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.slope {
+  background: linear-gradient(135deg, #073f72, #1cafff);
+}
+
+.geometry {
+  background: linear-gradient(135deg, #33116f, #a14bff);
+}
+
+.racing {
+  background: linear-gradient(135deg, #791c55, #ff5e9d);
+}
+
+.horror {
+  background: linear-gradient(135deg, #111111, #5b1745);
+}
+
+.game-card h3 {
+  margin: 17px 15px 7px;
+}
+
+.game-card p {
+  color: #a3a9c9;
+  font-size: 12px;
+  margin: 0 15px 18px;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 35px;
+  text-align: center;
+  background: #0d1022;
+  border-top: 1px solid #292e5b;
+}
+
+footer p {
+  margin-top: 12px;
+  color: #777fa8;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+@media (max-width: 750px) {
+  .header {
+    padding: 0 5%;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .categories,
+  .game-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #categories,
+  #games {
+    padding: 25px 5%;
+  }
+}
+
+@media (max-width: 400px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  nav {
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+}
